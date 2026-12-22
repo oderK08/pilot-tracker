@@ -31,7 +31,11 @@
     "ret_since": -2.491606669554388,
     "excess_since": -2.20331543604334,
     "ret_30d": -0.9331839919986764,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t12",
@@ -65,7 +69,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t10",
@@ -99,7 +107,11 @@
     "ret_since": -1.5052063590305456,
     "excess_since": -1.2169151255194977,
     "ret_30d": 0.33254665843437176,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_a9754ff5-901a-4877-b7be-a647bd361c52_t12",
@@ -133,7 +145,11 @@
     "ret_since": -1.107576243609523,
     "excess_since": -0.819285010098475,
     "ret_30d": 0.031795209095952716,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_a9754ff5-901a-4877-b7be-a647bd361c52_t11",
@@ -167,7 +183,11 @@
     "ret_since": -0.7992890478933645,
     "excess_since": -0.5109978143823166,
     "ret_30d": -0.3146816982650427,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_a9754ff5-901a-4877-b7be-a647bd361c52_t10",
@@ -201,7 +221,11 @@
     "ret_since": -0.5356450995601388,
     "excess_since": -0.24735386604909088,
     "ret_30d": -0.1442103286030774,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t6",
@@ -235,7 +259,11 @@
     "ret_since": -1.3627335783541588,
     "excess_since": -1.0744423448431109,
     "ret_30d": 0.11078935492397275,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t14",
@@ -269,7 +297,11 @@
     "ret_since": -34.93458549354288,
     "excess_since": -35.069872372490934,
     "ret_30d": -6.364347863160523,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t1",
@@ -303,7 +335,11 @@
     "ret_since": -9.04545283207737,
     "excess_since": -9.180739711025423,
     "ret_30d": 0.5373544228564557,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_a9754ff5-901a-4877-b7be-a647bd361c52_t17",
@@ -337,7 +373,11 @@
     "ret_since": -2.4227054965261443,
     "excess_since": -2.5579923754741962,
     "ret_30d": -2.0495240870486673,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_a9754ff5-901a-4877-b7be-a647bd361c52_t16",
@@ -371,7 +411,11 @@
     "ret_since": 12.14158914233797,
     "excess_since": 12.006302263389918,
     "ret_30d": 8.46457954461985,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t0",
@@ -405,7 +449,11 @@
     "ret_since": -0.6791774057965874,
     "excess_since": 0.6919867816642775,
     "ret_30d": -1.190317966566138,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t2",
@@ -439,7 +487,11 @@
     "ret_since": -35.68239896769623,
     "excess_since": -34.31123478023537,
     "ret_30d": -22.551021574934715,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t3",
@@ -473,7 +525,11 @@
     "ret_since": -1.3843036288875952,
     "excess_since": -0.013139441426730292,
     "ret_30d": -3.1823064486589496,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t5",
@@ -507,7 +563,11 @@
     "ret_since": -6.20991012747692,
     "excess_since": -3.4116264900888176,
     "ret_30d": -0.8366659184086714,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t7",
@@ -541,7 +601,11 @@
     "ret_since": -1.369215120518961,
     "excess_since": 0.0019490669419037765,
     "ret_30d": -2.9315182599004457,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t8",
@@ -575,7 +639,11 @@
     "ret_since": 0.38916034776818204,
     "excess_since": 1.7603245352290469,
     "ret_30d": 3.2579094307799474,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t9",
@@ -609,7 +677,11 @@
     "ret_since": 1.2455858995793383,
     "excess_since": 2.616750087040203,
     "ret_30d": -2.128467881063583,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t13",
@@ -643,7 +715,11 @@
     "ret_since": -6.258454027077202,
     "excess_since": -4.887289839616337,
     "ret_30d": -0.9658103063142193,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t14",
@@ -677,7 +753,11 @@
     "ret_since": 0.24238782620170066,
     "excess_since": 1.6135520136625656,
     "ret_30d": -6.821327460530992,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t15",
@@ -711,7 +791,11 @@
     "ret_since": -0.29425093767262855,
     "excess_since": 1.0769132497882363,
     "ret_30d": -0.898476014748449,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_727b4eb6-d8c7-4792-aa5b-c651c2d72f9c_t1",
@@ -745,7 +829,11 @@
     "ret_since": 1.4491194691045262,
     "excess_since": 2.8202836565653913,
     "ret_30d": -1.4818049993898479,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t13",
@@ -779,7 +867,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t11",
@@ -813,7 +905,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t9",
@@ -847,7 +943,11 @@
     "ret_since": -1.7888300438365634,
     "excess_since": -0.41766585637569853,
     "ret_30d": 0.49083436599506974,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t8",
@@ -881,7 +981,11 @@
     "ret_since": 0.022271767528768718,
     "excess_since": 1.3934359549896336,
     "ret_30d": 0.009989150609037217,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t6",
@@ -915,7 +1019,11 @@
     "ret_since": -1.1390093023161816,
     "excess_since": 0.2321548851446833,
     "ret_30d": 0.5827538331888372,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t5",
@@ -949,7 +1057,11 @@
     "ret_since": -0.7605400513404132,
     "excess_since": 0.6106241361204516,
     "ret_30d": 0.14388426028513704,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t4",
@@ -983,7 +1095,11 @@
     "ret_since": -2.344600004696429,
     "excess_since": -0.9734358172355639,
     "ret_30d": 1.8205644953971158,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t3",
@@ -1017,7 +1133,11 @@
     "ret_since": -1.1768454346299935,
     "excess_since": 0.1943187528308714,
     "ret_30d": 0.7527556051419466,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t7",
@@ -1051,7 +1171,11 @@
     "ret_since": -0.4492166161887244,
     "excess_since": 0.9219475712721406,
     "ret_30d": 0.394206360430553,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t0",
@@ -1085,7 +1209,11 @@
     "ret_since": -2.345796389000438,
     "excess_since": -0.9746322015395732,
     "ret_30d": -0.6728983371057243,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_a9754ff5-901a-4877-b7be-a647bd361c52_t14",
@@ -1119,7 +1247,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_2e076759-19df-458d-a3be-53610b8be5d0_t2",
@@ -1153,7 +1285,11 @@
     "ret_since": -1.319000693089301,
     "excess_since": 0.05216349437156387,
     "ret_30d": 0.5542008348867802,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_c52854ed-a778-483a-883c-0ba2bba17877_t4",
@@ -1187,7 +1323,11 @@
     "ret_since": -6.4380690712457405,
     "excess_since": -4.203190345450215,
     "ret_30d": -8.700102625901803,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_9c0b720d-7e27-4b02-8cf5-a85ba88c9543_t4",
@@ -1221,7 +1361,11 @@
     "ret_since": 7.54407737534204,
     "excess_since": 9.778956101137565,
     "ret_30d": 5.427898440591558,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_9c0b720d-7e27-4b02-8cf5-a85ba88c9543_t3",
@@ -1255,7 +1399,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_c52854ed-a778-483a-883c-0ba2bba17877_t3",
@@ -1289,7 +1437,11 @@
     "ret_since": 2.682982689139713,
     "excess_since": 2.8959947673121094,
     "ret_30d": 5.61308125987173,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_9c0b720d-7e27-4b02-8cf5-a85ba88c9543_t2",
@@ -1323,7 +1475,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_c52854ed-a778-483a-883c-0ba2bba17877_t2",
@@ -1357,7 +1513,11 @@
     "ret_since": -0.8615162598535193,
     "excess_since": -0.754892550196866,
     "ret_30d": -0.19144895937310752,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_9c0b720d-7e27-4b02-8cf5-a85ba88c9543_t0",
@@ -1391,7 +1551,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_9c0b720d-7e27-4b02-8cf5-a85ba88c9543_t1",
@@ -1425,7 +1589,11 @@
     "ret_since": 10.176573327715282,
     "excess_since": 9.37717318951965,
     "ret_30d": 8.82899432209268,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_c52854ed-a778-483a-883c-0ba2bba17877_t0",
@@ -1459,7 +1627,11 @@
     "ret_since": 0.0793106099782594,
     "excess_since": -0.7200895282173725,
     "ret_30d": 0.4106517192723081,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_c52854ed-a778-483a-883c-0ba2bba17877_t1",
@@ -1493,7 +1665,11 @@
     "ret_since": 7.103218747761794,
     "excess_since": 6.303818609566162,
     "ret_30d": 6.733258041400685,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_4184cc9a-78e0-45f3-84f7-642011e6ff98_t3",
@@ -1527,7 +1703,11 @@
     "ret_since": 1.051245087853787,
     "excess_since": -2.032883084166383,
     "ret_30d": 1.1587638649049397,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_4184cc9a-78e0-45f3-84f7-642011e6ff98_t4",
@@ -1561,7 +1741,11 @@
     "ret_since": 21.40662049289677,
     "excess_since": 18.3224923208766,
     "ret_30d": 14.172574562678317,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_4184cc9a-78e0-45f3-84f7-642011e6ff98_t5",
@@ -1595,7 +1779,11 @@
     "ret_since": 3.0683272471643663,
     "excess_since": -0.015800924855803977,
     "ret_30d": 1.7337792907578242,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_4a558db2-e492-4e8f-8a28-7b703a5c8e08_t5",
@@ -1629,7 +1817,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_28e465df-caf1-4a98-8ebc-605e1e1ba99b_t3",
@@ -1663,7 +1855,11 @@
     "ret_since": 7.269729176217061,
     "excess_since": 4.185601004196891,
     "ret_30d": 9.20510940094041,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_28e465df-caf1-4a98-8ebc-605e1e1ba99b_t2",
@@ -1697,7 +1893,11 @@
     "ret_since": 0.19171125198826433,
     "excess_since": -1.9420873616382028,
     "ret_30d": 3.557401884138076,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_4184cc9a-78e0-45f3-84f7-642011e6ff98_t0",
@@ -1731,7 +1931,11 @@
     "ret_since": -17.87504285639634,
     "excess_since": -20.00884147002281,
     "ret_30d": -16.789173295335058,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_4184cc9a-78e0-45f3-84f7-642011e6ff98_t2",
@@ -1765,7 +1969,11 @@
     "ret_since": 3.969620070038383,
     "excess_since": -0.03617900574424926,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_28e465df-caf1-4a98-8ebc-605e1e1ba99b_t1",
@@ -1799,7 +2007,11 @@
     "ret_since": 3.465275853530624,
     "excess_since": -0.5405232222520082,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_4184cc9a-78e0-45f3-84f7-642011e6ff98_t1",
@@ -1833,7 +2045,11 @@
     "ret_since": 5.39912981232484,
     "excess_since": 1.8855328280305153,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_28e465df-caf1-4a98-8ebc-605e1e1ba99b_t0",
@@ -1867,7 +2083,11 @@
     "ret_since": -5.06076512620926,
     "excess_since": -7.834411417594253,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_f727289a-4d72-4c90-a3ea-63d5bcd23398_t8",
@@ -1901,7 +2121,11 @@
     "ret_since": 133.30769828064555,
     "excess_since": 79.70635306819194,
     "ret_30d": 33.160293467892586,
-    "ret_1y": 124.71961009163097
+    "ret_1y": 124.71961009163097,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_f727289a-4d72-4c90-a3ea-63d5bcd23398_t7",
@@ -1935,7 +2159,11 @@
     "ret_since": 41.310708908675124,
     "excess_since": -12.290636303778484,
     "ret_30d": 9.61418057819321,
-    "ret_1y": 42.67525356290114
+    "ret_1y": 42.67525356290114,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_f727289a-4d72-4c90-a3ea-63d5bcd23398_t6",
@@ -1969,7 +2197,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_f727289a-4d72-4c90-a3ea-63d5bcd23398_t5",
@@ -2003,7 +2235,11 @@
     "ret_since": 2.2885045091703793,
     "excess_since": -36.71480969250085,
     "ret_30d": 0.9899772236379794,
-    "ret_1y": 3.214193930619395
+    "ret_1y": 3.214193930619395,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_f727289a-4d72-4c90-a3ea-63d5bcd23398_t4",
@@ -2037,7 +2273,11 @@
     "ret_since": 4.661373801228942,
     "excess_since": -37.18866551439983,
     "ret_30d": 23.46218376459287,
-    "ret_1y": 28.773583359938883
+    "ret_1y": 28.773583359938883,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_f727289a-4d72-4c90-a3ea-63d5bcd23398_t3",
@@ -2071,7 +2311,11 @@
     "ret_since": 29.477143473766265,
     "excess_since": -15.597622448397477,
     "ret_30d": 22.243752030481282,
-    "ret_1y": 13.091689225744844
+    "ret_1y": 13.091689225744844,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_f727289a-4d72-4c90-a3ea-63d5bcd23398_t1",
@@ -2105,7 +2349,11 @@
     "ret_since": 9.486755038922496,
     "excess_since": -35.588010883241246,
     "ret_30d": 23.68219195994897,
-    "ret_1y": 37.43835071486183
+    "ret_1y": 37.43835071486183,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_f727289a-4d72-4c90-a3ea-63d5bcd23398_t0",
@@ -2139,7 +2387,11 @@
     "ret_since": -34.218169602500495,
     "excess_since": -79.29293552466424,
     "ret_30d": -50.10426387502941,
-    "ret_1y": -45.91822682556979
+    "ret_1y": -45.91822682556979,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_f727289a-4d72-4c90-a3ea-63d5bcd23398_t2",
@@ -2173,7 +2425,11 @@
     "ret_since": 31.167870969266282,
     "excess_since": -13.46939324807606,
     "ret_30d": 24.000865893208612,
-    "ret_1y": 18.019738504909917
+    "ret_1y": 18.019738504909917,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t9",
@@ -2207,7 +2463,11 @@
     "ret_since": 24.397272528017922,
     "excess_since": 10.200859899365007,
     "ret_30d": -0.6827388566602444,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t3",
@@ -2241,7 +2501,11 @@
     "ret_since": -14.544768551014736,
     "excess_since": -28.44721419867229,
     "ret_30d": 5.885292844622201,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t4",
@@ -2275,7 +2539,11 @@
     "ret_since": 14.472011842709904,
     "excess_since": -2.5294955861193635,
     "ret_30d": -1.993211683100899,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t10",
@@ -2309,7 +2577,11 @@
     "ret_since": 25.828628961447958,
     "excess_since": 8.520622228340681,
     "ret_30d": 3.0689909502792183,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t8",
@@ -2343,7 +2615,11 @@
     "ret_since": 19.1473056003219,
     "excess_since": 1.839298867214623,
     "ret_30d": 4.888206037807982,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t13",
@@ -2377,7 +2653,11 @@
     "ret_since": 12.743624227349853,
     "excess_since": -3.4073759812160187,
     "ret_30d": -1.7741106355607752,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t1",
@@ -2411,7 +2691,11 @@
     "ret_since": -2.228149146361877,
     "excess_since": -18.379149354927748,
     "ret_30d": -2.8784696053228123,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t2",
@@ -2445,7 +2729,11 @@
     "ret_since": 20.496901500677424,
     "excess_since": 4.345901292111552,
     "ret_30d": -0.5928828213683369,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t5",
@@ -2479,7 +2767,11 @@
     "ret_since": 16.602346579254935,
     "excess_since": 0.4513463706890626,
     "ret_30d": 1.5834698565682401,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t6",
@@ -2513,7 +2805,11 @@
     "ret_since": 16.133655079313996,
     "excess_since": -0.01734512925187559,
     "ret_30d": 3.8578828686853943,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t7",
@@ -2547,7 +2843,11 @@
     "ret_since": 26.9015293891653,
     "excess_since": 10.750529180599429,
     "ret_30d": 7.631576936224352,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t11",
@@ -2581,7 +2881,11 @@
     "ret_since": -13.77383472567066,
     "excess_since": -29.924834934236532,
     "ret_30d": 12.787643942277688,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t12",
@@ -2615,7 +2919,11 @@
     "ret_since": 14.126740473599481,
     "excess_since": -2.0242597349663907,
     "ret_30d": -12.523574749754927,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_51455bcd-4966-4e77-b481-09897ada81ae_t0",
@@ -2649,7 +2957,11 @@
     "ret_since": 23.36456423897173,
     "excess_since": 7.213564030405859,
     "ret_30d": 3.948470122598127,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_6298991b-e48f-4b11-9bbb-dfc94a7e1b32_t3",
@@ -2683,7 +2995,11 @@
     "ret_since": 2.1927881963656657,
     "excess_since": 3.939847738989606,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_0632f542-7ac2-46e4-bd9c-603e3673f0cd_t4",
@@ -2717,7 +3033,11 @@
     "ret_since": -6.553714293042417,
     "excess_since": -4.806654750418477,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_6298991b-e48f-4b11-9bbb-dfc94a7e1b32_t2",
@@ -2751,7 +3071,11 @@
     "ret_since": -4.422380636210945,
     "excess_since": -3.8021404018478804,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_0632f542-7ac2-46e4-bd9c-603e3673f0cd_t3",
@@ -2785,7 +3109,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_0632f542-7ac2-46e4-bd9c-603e3673f0cd_t2",
@@ -2819,7 +3147,11 @@
     "ret_since": -3.873712681495985,
     "excess_since": -3.2534724471329204,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_6298991b-e48f-4b11-9bbb-dfc94a7e1b32_t1",
@@ -2853,7 +3185,11 @@
     "ret_since": -0.6694874434722263,
     "excess_since": -0.891098051328298,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_0632f542-7ac2-46e4-bd9c-603e3673f0cd_t1",
@@ -2887,7 +3223,11 @@
     "ret_since": -0.06682731054746387,
     "excess_since": -0.2884379184035355,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_0632f542-7ac2-46e4-bd9c-603e3673f0cd_t0",
@@ -2921,7 +3261,11 @@
     "ret_since": -3.3296093607158994,
     "excess_since": -2.4464557134318334,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_6298991b-e48f-4b11-9bbb-dfc94a7e1b32_t0",
@@ -2955,7 +3299,11 @@
     "ret_since": -0.8815769073693127,
     "excess_since": 0.0015767399147532668,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_7dfdae57-9401-4bf1-9059-85d1e5ee4a84_t5",
@@ -2989,7 +3337,11 @@
     "ret_since": -3.326762622151936,
     "excess_since": -3.6192814446602024,
     "ret_30d": -2.965461810354555,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_7dfdae57-9401-4bf1-9059-85d1e5ee4a84_t4",
@@ -3023,7 +3375,11 @@
     "ret_since": 0.26183912016887184,
     "excess_since": -0.030679702339394432,
     "ret_30d": 2.1058489021152504,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_7dfdae57-9401-4bf1-9059-85d1e5ee4a84_t3",
@@ -3057,7 +3413,11 @@
     "ret_since": -4.92309681337099,
     "excess_since": -5.2156156358792565,
     "ret_30d": -3.3919269857930026,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_94c5f7b9-cdbc-40b4-aeba-de920da58588_t9",
@@ -3091,7 +3451,11 @@
     "ret_since": -1.228143508209619,
     "excess_since": -1.5206623307178853,
     "ret_30d": -1.3114093590943445,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_94c5f7b9-cdbc-40b4-aeba-de920da58588_t8",
@@ -3125,7 +3489,11 @@
     "ret_since": -1.0087366719655624,
     "excess_since": -1.3012554944738286,
     "ret_30d": -4.128536885931353,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_94c5f7b9-cdbc-40b4-aeba-de920da58588_t7",
@@ -3159,7 +3527,11 @@
     "ret_since": -1.0772555466070903,
     "excess_since": -1.3697743691153565,
     "ret_30d": -2.7203481594023735,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_94c5f7b9-cdbc-40b4-aeba-de920da58588_t6",
@@ -3193,7 +3565,11 @@
     "ret_since": -1.1277389956202544,
     "excess_since": -1.4202578181285206,
     "ret_30d": -2.6350035491327377,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_94c5f7b9-cdbc-40b4-aeba-de920da58588_t5",
@@ -3227,7 +3603,11 @@
     "ret_since": -0.8294843902215897,
     "excess_since": -1.122003212729856,
     "ret_30d": -1.9529616254423812,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_94c5f7b9-cdbc-40b4-aeba-de920da58588_t4",
@@ -3261,7 +3641,11 @@
     "ret_since": -1.7649772912139556,
     "excess_since": -2.057496113722222,
     "ret_30d": -3.256662059086889,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_94c5f7b9-cdbc-40b4-aeba-de920da58588_t3",
@@ -3295,7 +3679,11 @@
     "ret_since": -1.0540507268328578,
     "excess_since": -1.346569549341124,
     "ret_30d": -2.242655296205381,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_7dfdae57-9401-4bf1-9059-85d1e5ee4a84_t6",
@@ -3329,7 +3717,11 @@
     "ret_since": -14.473082223963157,
     "excess_since": -14.765601046471424,
     "ret_30d": 0.11967467870983191,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_94c5f7b9-cdbc-40b4-aeba-de920da58588_t2",
@@ -3363,7 +3755,11 @@
     "ret_since": 0.2066297617010389,
     "excess_since": 1.3533410754332624,
     "ret_30d": -0.02686328785676129,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_7dfdae57-9401-4bf1-9059-85d1e5ee4a84_t2",
@@ -3397,7 +3793,11 @@
     "ret_since": -0.6263685858508384,
     "excess_since": 0.5203427278813851,
     "ret_30d": -1.670318883838467,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_94c5f7b9-cdbc-40b4-aeba-de920da58588_t0",
@@ -3431,7 +3831,11 @@
     "ret_since": -2.3744983514459834,
     "excess_since": -2.042137665317197,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_94c5f7b9-cdbc-40b4-aeba-de920da58588_t1",
@@ -3465,7 +3869,11 @@
     "ret_since": 1.9942240485097862,
     "excess_since": 2.3265847346385726,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_7dfdae57-9401-4bf1-9059-85d1e5ee4a84_t1",
@@ -3499,7 +3907,11 @@
     "ret_since": -18.649181818366685,
     "excess_since": -18.316821132237898,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_7dfdae57-9401-4bf1-9059-85d1e5ee4a84_t0",
@@ -3533,7 +3945,11 @@
     "ret_since": -1.9758922039308668,
     "excess_since": -1.1047198683705104,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_06b7b716-bdc0-4c47-a4aa-96624e1e702c_t0",
@@ -3567,7 +3983,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_06b7b716-bdc0-4c47-a4aa-96624e1e702c_t1",
@@ -3601,7 +4021,11 @@
     "ret_since": 0.41418157301530206,
     "excess_since": 5.853525495438784,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_21941188-c04d-4713-8e6f-d954918e93fd_t0",
@@ -3635,7 +4059,11 @@
     "ret_since": 0.06310218493722601,
     "excess_since": 5.502446107360708,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "senate_21941188-c04d-4713-8e6f-d954918e93fd_t1",
@@ -3669,6 +4097,10 @@
     "ret_since": 0.26542095075910005,
     "excess_since": 5.704764873182581,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   }
 ]

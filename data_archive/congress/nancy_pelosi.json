@@ -31,7 +31,11 @@
     "ret_since": -1.0866468367436402,
     "excess_since": 1.0693913902676448,
     "ret_30d": 7.2443158573602355,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "house_20034836_g0",
@@ -65,7 +69,11 @@
     "ret_since": -19.881498232658878,
     "excess_since": -17.72546000564759,
     "ret_30d": 14.858738114912864,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "house_20035143_g3",
@@ -99,7 +107,11 @@
     "ret_since": -5.388863183022746,
     "excess_since": -8.980540106466918,
     "ret_30d": -5.480933248830406,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "house_20035143_g2",
@@ -133,7 +145,11 @@
     "ret_since": -5.388863183022746,
     "excess_since": -8.980540106466918,
     "ret_30d": -5.480933248830406,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "house_20035143_g0",
@@ -167,7 +183,11 @@
     "ret_since": 17.118283304108434,
     "excess_since": 13.526606380664262,
     "ret_30d": 10.346695303133602,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "house_20035143_g4",
@@ -201,7 +221,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "house_20035143_g1",
@@ -235,7 +259,11 @@
     "ret_since": 29.789018244514875,
     "excess_since": 26.467204968301253,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "house_20035553_g0",
@@ -269,7 +297,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "house_20035780_g0",
@@ -303,7 +335,11 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   },
   {
     "id": "house_20037991_g0",
@@ -337,6 +373,10 @@
     "ret_since": NaN,
     "excess_since": NaN,
     "ret_30d": NaN,
-    "ret_1y": NaN
+    "ret_1y": NaN,
+    "public_date": NaN,
+    "account": NaN,
+    "asset_class": NaN,
+    "est_value": NaN
   }
 ]
